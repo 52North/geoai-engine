@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Open Pioneer GeoAI Engine</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6121"/>
+      <stop offset="0.7" stop-color="#FDA92D"/>
+    </linearGradient>
+    <linearGradient id="ground" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="1024">
+      <stop offset="0" stop-color="#4A1766"/>
+      <stop offset="1" stop-color="#1D1068"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="512" cy="512" r="500"/></clipPath>
+    <clipPath id="planet"><circle cx="512" cy="1560" r="860"/></clipPath>
+    <clipPath id="pin"><path d="M 512 760 L 364.3 463.6 A 165 165 0 1 1 659.7 463.6 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#disc)">
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+    <!-- Geo: planet horizon with graticule -->
+    <circle cx="512" cy="1560" r="860" fill="url(#ground)"/>
+    <g clip-path="url(#planet)" fill="none" stroke="#FDA92D" stroke-width="12" stroke-opacity="0.85">
+      <circle cx="512" cy="1560" r="770"/>
+      <circle cx="512" cy="1560" r="660"/>
+      <ellipse cx="512" cy="1560" rx="260" ry="860"/>
+      <ellipse cx="512" cy="1560" rx="560" ry="860"/>
+      <line x1="512" y1="700" x2="512" y2="1100"/>
+    </g>
+    <!-- AI: neural network spanning the sky (white) -->
+    <g stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.75" stroke-linecap="round">
+      <line x1="140" y1="335" x2="290" y2="265"/>
+      <line x1="140" y1="335" x2="290" y2="390"/>
+      <line x1="140" y1="335" x2="290" y2="515"/>
+      <line x1="140" y1="445" x2="290" y2="265"/>
+      <line x1="140" y1="445" x2="290" y2="390"/>
+      <line x1="140" y1="445" x2="290" y2="515"/>
+      <line x1="290" y1="265" x2="512" y2="300"/>
+      <line x1="290" y1="265" x2="512" y2="390"/>
+      <line x1="290" y1="265" x2="512" y2="480"/>
+      <line x1="290" y1="390" x2="512" y2="300"/>
+      <line x1="290" y1="390" x2="512" y2="390"/>
+      <line x1="290" y1="390" x2="512" y2="480"/>
+      <line x1="290" y1="515" x2="512" y2="300"/>
+      <line x1="290" y1="515" x2="512" y2="390"/>
+      <line x1="290" y1="515" x2="512" y2="480"/>
+      <line x1="512" y1="300" x2="734" y2="265"/>
+      <line x1="512" y1="300" x2="734" y2="390"/>
+      <line x1="512" y1="300" x2="734" y2="515"/>
+      <line x1="512" y1="390" x2="734" y2="265"/>
+      <line x1="512" y1="390" x2="734" y2="390"/>
+      <line x1="512" y1="390" x2="734" y2="515"/>
+      <line x1="512" y1="480" x2="734" y2="265"/>
+      <line x1="512" y1="480" x2="734" y2="390"/>
+      <line x1="512" y1="480" x2="734" y2="515"/>
+      <line x1="734" y1="265" x2="884" y2="335"/>
+      <line x1="734" y1="265" x2="884" y2="445"/>
+      <line x1="734" y1="390" x2="884" y2="335"/>
+      <line x1="734" y1="390" x2="884" y2="445"/>
+      <line x1="734" y1="515" x2="884" y2="335"/>
+      <line x1="734" y1="515" x2="884" y2="445"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle cx="140" cy="335" r="20"/>
+      <circle cx="140" cy="445" r="20"/>
+      <circle cx="290" cy="265" r="20"/>
+      <circle cx="290" cy="390" r="20"/>
+      <circle cx="290" cy="515" r="20"/>
+      <circle cx="512" cy="300" r="20"/>
+      <circle cx="512" cy="390" r="20"/>
+      <circle cx="512" cy="480" r="20"/>
+      <circle cx="734" cy="265" r="20"/>
+      <circle cx="734" cy="390" r="20"/>
+      <circle cx="734" cy="515" r="20"/>
+      <circle cx="884" cy="335" r="20"/>
+      <circle cx="884" cy="445" r="20"/>
+    </g>
+    <!-- Geo: location pin -->
+    <path d="M 512 760 L 364.3 463.6 A 165 165 0 1 1 659.7 463.6 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+    <!-- AI: the network continues inside the pin (purple) -->
+    <g clip-path="url(#pin)">
+      <g stroke="#4A1766" stroke-width="7" stroke-linecap="round">
+      <line x1="140" y1="335" x2="290" y2="265"/>
+      <line x1="140" y1="335" x2="290" y2="390"/>
+      <line x1="140" y1="335" x2="290" y2="515"/>
+      <line x1="140" y1="445" x2="290" y2="265"/>
+      <line x1="140" y1="445" x2="290" y2="390"/>
+      <line x1="140" y1="445" x2="290" y2="515"/>
+      <line x1="290" y1="265" x2="512" y2="300"/>
+      <line x1="290" y1="265" x2="512" y2="390"/>
+      <line x1="290" y1="265" x2="512" y2="480"/>
+      <line x1="290" y1="390" x2="512" y2="300"/>
+      <line x1="290" y1="390" x2="512" y2="390"/>
+      <line x1="290" y1="390" x2="512" y2="480"/>
+      <line x1="290" y1="515" x2="512" y2="300"/>
+      <line x1="290" y1="515" x2="512" y2="390"/>
+      <line x1="290" y1="515" x2="512" y2="480"/>
+      <line x1="512" y1="300" x2="734" y2="265"/>
+      <line x1="512" y1="300" x2="734" y2="390"/>
+      <line x1="512" y1="300" x2="734" y2="515"/>
+      <line x1="512" y1="390" x2="734" y2="265"/>
+      <line x1="512" y1="390" x2="734" y2="390"/>
+      <line x1="512" y1="390" x2="734" y2="515"/>
+      <line x1="512" y1="480" x2="734" y2="265"/>
+      <line x1="512" y1="480" x2="734" y2="390"/>
+      <line x1="512" y1="480" x2="734" y2="515"/>
+      <line x1="734" y1="265" x2="884" y2="335"/>
+      <line x1="734" y1="265" x2="884" y2="445"/>
+      <line x1="734" y1="390" x2="884" y2="335"/>
+      <line x1="734" y1="390" x2="884" y2="445"/>
+      <line x1="734" y1="515" x2="884" y2="335"/>
+      <line x1="734" y1="515" x2="884" y2="445"/>
+      </g>
+      <g fill="#4A1766">
+      <circle cx="140" cy="335" r="20"/>
+      <circle cx="140" cy="445" r="20"/>
+      <circle cx="290" cy="265" r="20"/>
+      <circle cx="290" cy="390" r="20"/>
+      <circle cx="290" cy="515" r="20"/>
+      <circle cx="512" cy="300" r="20"/>
+      <circle cx="512" cy="390" r="20"/>
+      <circle cx="512" cy="480" r="20"/>
+      <circle cx="734" cy="265" r="20"/>
+      <circle cx="734" cy="390" r="20"/>
+      <circle cx="734" cy="515" r="20"/>
+      <circle cx="884" cy="335" r="20"/>
+      <circle cx="884" cy="445" r="20"/>
+      </g>
+      <circle cx="512" cy="390" r="30" fill="#FF6121"/>
+    </g>
+  </g>
+</svg>

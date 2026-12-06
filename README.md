@@ -3,7 +3,7 @@
 The GeoAI Engine adds AI capabilities to existing (geo)data platforms. It keeps a vector database in sync with an existing data store, enabling natural-language search with LLM-generated answers, and provides AI-assisted workflows in which sandboxed AI agents work under human review.
 
 
-![High-level architecture of the GeoAI Engine](high-level-architecture.png)
+![High-level architecture of the GeoAI Engine](architecture/images/high-level-architecture.png)
 
 ## Key Concepts
 

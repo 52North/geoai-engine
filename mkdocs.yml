@@ -1,0 +1,66 @@
+site_name: GeoAI Engine – Architecture
+site_description: arc42 architecture documentation of the GeoAI Engine
+repo_url: https://github.com/52North/geoai-engine
+repo_name: 52North/geoai-engine
+edit_uri: edit/main/architecture/
+docs_dir: architecture
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Overview: README.md
+  - 1. Introduction and Goals: 01_introduction_and_goals.md
+  - 2. Architecture Constraints: 02_architecture_constraints.md
+  - 3. Context and Scope: 03_context_and_scope.md
+  - 4. Solution Strategy: 04_solution_strategy.md
+  - 5. Building Block View: 05_building_block_view.md
+  - 6. Runtime View: 06_runtime_view.md
+  - 7. Deployment View: 07_deployment_view.md
+  - 8. Cross-cutting Concepts: 08_concepts.md
+  - 9. Architecture Decisions: 09_architecture_decisions.md
+  - 10. Quality Requirements: 10_quality_requirements.md
+  - 11. Risks and Technical Debts: 11_technical_risks.md
+  - 12. Glossary: 12_glossary.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
