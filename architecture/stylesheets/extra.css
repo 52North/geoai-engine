@@ -1,0 +1,60 @@
+/* GeoAI Engine theme – colours taken from the logo
+   sky:    #FF6121 → #FDA92D (orange → amber)
+   ground: #4A1766 → #1D1068 (purple → navy) */
+
+:root {
+  --geoai-orange: #ff6121;
+  --geoai-amber: #fda92d;
+  --geoai-purple: #4a1766;
+  --geoai-navy: #1d1068;
+}
+
+/* Light mode */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--geoai-purple);
+  --md-primary-fg-color--light: #6b2f8f;
+  --md-primary-fg-color--dark: var(--geoai-navy);
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+
+  --md-accent-fg-color: var(--geoai-orange);
+  --md-accent-fg-color--transparent: #ff61211a;
+
+  --md-typeset-a-color: #6b2f8f;
+}
+
+/* Dark mode: navy-tinted background, amber links */
+[data-md-color-scheme="slate"] {
+  --md-hue: 250;
+  --md-default-bg-color: #14102b;
+  --md-code-bg-color: #1e1838;
+
+  --md-primary-fg-color: var(--geoai-purple);
+  --md-primary-fg-color--light: #6b2f8f;
+  --md-primary-fg-color--dark: var(--geoai-navy);
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+
+  --md-accent-fg-color: var(--geoai-amber);
+  --md-accent-fg-color--transparent: #fda92d1a;
+
+  --md-typeset-a-color: var(--geoai-amber);
+}
+
+/* Header and tabs: purple → navy like the logo's ground */
+.md-header,
+.md-tabs {
+  background: linear-gradient(90deg, var(--geoai-purple), var(--geoai-navy));
+}
+
+/* Thin sunset stripe under the header */
+.md-header {
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--geoai-orange), var(--geoai-amber)) 1;
+}
+
+/* Slightly larger round logo in the header */
+.md-header__button.md-logo img {
+  height: 2rem;
+  width: 2rem;
+}

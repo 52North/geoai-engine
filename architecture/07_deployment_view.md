@@ -18,8 +18,8 @@
 
 ## 7.2 Infrastructure Level 2
 
-### 7.2.1 \<Infrastructure Element 1\>
+### 7.2.1 &lt;Infrastructure Element 1&gt;
 
 *Diagram and explanation*
 
-### 7.2.2 \<Infrastructure Element 2\>
+### 7.2.2 &lt;Infrastructure Element 2&gt;

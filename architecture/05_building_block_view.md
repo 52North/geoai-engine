@@ -20,7 +20,7 @@
 
 > Description of the important interfaces between the building blocks.
 
-### 5.1.1 \<Building Block 1\> (Blackbox)
+### 5.1.1 &lt;Building Block 1&gt; (Blackbox)
 
 * **Purpose / Responsibility:**
 * **Interface(s):**
@@ -29,19 +29,19 @@
 * **Fulfilled Requirements:**
 * **Open Issues / Problems / Risks:**
 
-### 5.1.2 \<Building Block 2\> (Blackbox)
+### 5.1.2 &lt;Building Block 2&gt; (Blackbox)
 
 * **Purpose / Responsibility:**
 * **Interface(s):**
 
 ## 5.2 Level 2
 
-### 5.2.1 Whitebox \<Building Block 1\>
+### 5.2.1 Whitebox &lt;Building Block 1&gt;
 
 > Internal structure of building block 1, using the same scheme as level 1.
 
-### 5.2.2 Whitebox \<Building Block 2\>
+### 5.2.2 Whitebox &lt;Building Block 2&gt;
 
 ## 5.3 Level 3
 
-### 5.3.1 Whitebox \<Building Block x.1\>
+### 5.3.1 Whitebox &lt;Building Block x.1&gt;

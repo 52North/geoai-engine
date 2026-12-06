@@ -6,7 +6,7 @@
 |----|-------|--------|------|
 | ADR-001 | | proposed / accepted / superseded | |
 
-## ADR-001: \<Title\>
+## ADR-001: &lt;Title&gt;
 
 * **Status:**
 * **Context:**
